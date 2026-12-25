@@ -21,3 +21,18 @@
 
 @use "pages/auth";
 @use "pages/dashboards";
+
+// Keep notifications visible at the viewport's top-right above the app shell.
+.toast-container.toast-top-right {
+  position: fixed !important;
+  top: 10px !important;
+  right: 24px !important;
+  bottom: auto !important;
+  left: auto !important;
+  z-index: 999999 !important;
+  max-width: calc(100vw - 32px);
+}
+
+.toast-container.toast-top-right .ngx-toastr {
+  width: min(360px, calc(100vw - 32px));
+}

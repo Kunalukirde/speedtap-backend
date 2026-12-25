@@ -28,7 +28,7 @@ const UserQuestionBankSchema = new mongoose.Schema(
     questionType: {
       type: String,
       required: false,
-      enum: ['radio', 'input', 'checkbox'],
+      enum: ['radio', 'input', 'checkbox', 'button'],
     },
     options: {
       type: [String],
